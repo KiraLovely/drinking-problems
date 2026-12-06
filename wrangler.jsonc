@@ -1,7 +1,15 @@
 {
+  "$schema": "node_modules/wrangler/config-schema.json",
   "name": "drinking-problems",
   "compatibility_date": "2026-12-06",
+  "observability": {
+    "enabled": true
+  },
   "assets": {
     "directory": "./public"
-  }
+  },
+  "compatibility_flags": [
+    "nodejs_compat"
+  ]
 }
+
