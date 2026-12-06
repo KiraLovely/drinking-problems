@@ -1,3 +1,7 @@
+[data-include] {
+    display: contents;
+}
+
 body {
     font-family: "JetBrains Mono Medium", sans-serif;
     margin: 0;
