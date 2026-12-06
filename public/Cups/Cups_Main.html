@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="author" content="Kira">
+  <meta name="description" content="A fan-made Gamersupps GG Archive - This is the main-page of every cup and type">
+  <meta name="keywords" content="Gamersupps, GG, Waifu,Cups , Archive">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="stylesheet" href="Cups_Main_StyShe.css">
+  <link rel="stylesheet" href="../Important/universal.css">
+  <link rel="icon" href="../Images/LogoSmall.ico">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,900;1,900&display=swap" rel="stylesheet">
+
+  <title>LoreLeakage</title>
+</head>
+<body>
+
+
+<header>
+  <img id="cupsMainBanner" alt="Cups Main Banner" src="">
+</header>
+
+
+<div data-include="/includes/navBar.html"></div>
+
+
+<main>
+
+  <div id="sorting_mechanism">
+
+    <button class="filterSortCups" id="SortAZ"><span>A to Z</span></button>
+    <button class="filterSortCups" id="SortZA"><span>Z to A</span></button>
+    <button class="filterSortCups" id="SortNO"><span>Newest to Oldest</span></button>
+    <button class="filterSortCups" id="SortON"><span>Oldest to Newest</span></button>
+    <button class="filterSortCups" id="SortCol"><span>Collab.</span></button>
+    <button class="filterSortCups" id="SortNCol"><span>Non-Collab.</span></button>
+    <button class="filterSortCups" id="SortMaP"><span>Plastic</span></button>
+    <button class="filterSortCups" id="SortMaM"><span>Metal</span></button>
+    <button class="filterSortCups" id="SortTyC"><span>Cups</span></button>
+    <button class="filterSortCups" id="SortTyJ"><span>Jugs</span></button>
+    <button class="filterSortCups" id="SortTyPx"><span>Pixel</span></button>
+    <button class="filterSortCups" id="ResetFilters"><span>Reset</span></button>
+
+    <label for="SortSpf">
+          <input placeholder="Search for a cup.." id="SortSpf">
+    </label>
+  </div>
+
+  <div id="plastic_container"></div>
+</main>
+
+
+<div data-include="/includes/footer.html"></div>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js"></script>
+<script src="../Important/universal.js"></script>
+<script src="cupsMain.js"></script>
+<script src="/includes/include.js"></script>
+
+</body>
+</html>

@@ -52,7 +52,7 @@ function renderVCardItems(vcardItems){
         // Makes the cards clickable, redirecting to article page
         card.addEventListener('click', () => {
             window.location.href =
-                `../archiveArticle.html?type=vcard&slug=${items.slug}`;
+                `../archiveArticle.html`;
         });
 
         card.innerHTML = `
