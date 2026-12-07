@@ -1,6 +1,15 @@
 body{
     background-color: black;
     color: white;
+
+    display:    grid;
+    column-gap: 0;
+    grid-template-rows: auto auto 35vw auto 1fr;
+    grid-template-areas:
+            'navBar'
+            'header'
+            'main'
+            'footer';
 }
 header{
     text-align: center;
